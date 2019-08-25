@@ -14,3 +14,5 @@ This project is based on a 1998 project which was able to detect gas patterns wi
 
 ## Data samples
 07:53:57.174 -> 33.00C,4.98V,93.00%,80.00%,85.00%,56.93k,53.21k,502.00k,399.60k,282.57k,239.76k,
+
+Screenshot of Arduino Serial Plotter when the nose detected some gas.
