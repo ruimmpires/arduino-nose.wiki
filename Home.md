@@ -19,5 +19,5 @@ Built a small box with a fan, connect to a ADC PC-card.
 ![](https://github.com/ruimmpires/arduino-nose/blob/master/sniffer_prototype_sensors.jpg)
 ![](https://github.com/ruimmpires/arduino-nose/blob/master/sniffer_prototype.jpg)
 Then tested the response to specific gases, with a program writen in C
-![](https://github.com/ruimmpires/arduino-nose/blob/master/gas_response.jpg)And assessed the different algorithms with what we didn't at the time, training data.
+![](https://github.com/ruimmpires/arduino-nose/blob/master/gas_response.jpg)And assessed the different algorithms with what we didn't know at the time, called training data.
 ![](https://github.com/ruimmpires/arduino-nose/blob/master/gas_recognition_methods.jpg)
