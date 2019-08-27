@@ -10,7 +10,7 @@ launching as /home/rpires/fritzing/fritzing-0.9.3b.linux.AMD64/Fritzing
 ## The original project
 This project is based on a 1998 project which was able to detect gas patterns with a few sensors. This new project reuses some scrapped sensors.
 ![](https://github.com/ruimmpires/arduino-nose/blob/master/IMG_20190731_004009.jpg)
-The main concept is that we don't need expensive and specific sensor per gas type. If we have enough gas sensors that respond in a different way to each gas, we can create a matrix of values per gas.
+The main concept is that we don't need expensive and specific sensor per gas type. If we have enough gas sensors that respond in a different way to each gas, we can get and anaçlyze a matrix of values per gas.
 ![](https://github.com/ruimmpires/arduino-nose/blob/master/gas_spectrum.jpg)
 In this project we used about 14 different sensors from Tamagushi, such as the TGS family.
 ![](https://github.com/ruimmpires/arduino-nose/blob/master/tgs2281_diagram.jpg)
