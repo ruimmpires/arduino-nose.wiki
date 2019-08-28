@@ -11,7 +11,7 @@ Here, Vl is the voltage at the Rl, which is measured by arduino in its ADC input
 With this I could get some data, e.g. via Arduino Serial Plotter when the nose detected some different gases.
 ![Screenshot of Arduino Serial Plotter when the nose detected some gas.](https://github.com/ruimmpires/arduino-nose/blob/master/Screenshot%20of%20Arduino%20Serial%20Plotter%20when%20the%20nose%20detected%20some%20gas.png)
 Whenever the arduino is restarted, the new R0 is calculated, as if these are the new "clean" air conditions.
-![](https://github.com/ruimmpires/arduino-nose/blob/master/serial_plotter_arduino_restart.png)
+![](https://github.com/ruimmpires/arduino-nose/blob/master/serial_plotter_arduino_restart.jpg)
 ## Data samples
 to be added
 ## next steps:
