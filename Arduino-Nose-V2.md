@@ -10,7 +10,7 @@ https://github.com/ruimmpires/arduino-nose/blob/master/arduino_nose2.ino
 I've used a micro-SD card holder which uses the SPI interface: 
 https://www.arduino.cc/en/reference/SPI
 ![](https://github.com/ruimmpires/arduino-nose/blob/master/Micro_TF_Card_Module_SPI_Arduino.jpg)
-I've bough this one here: https://www.banggood.com/Micro-TF-Card-Memory-Shield-Module-SPI-Micro-Storage-Card-Adapter-For-Arduino-p-919914.html?rmmds=myorder&cur_warehouse=CN
+I've bough this one here: https://www.banggood.com/Micro-TF-Card-Memory-Shield-Module-SPI-Micro-Storage-Card-Adapter-For-Arduino-p-919914.html?cur_warehouse=CN
 
 More info about the card and how to use the libraries:
 https://www.arduino.cc/en/Tutorial/Datalogger
