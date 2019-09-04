@@ -15,3 +15,6 @@ I've bough this one here: https://www.banggood.com/Micro-TF-Card-Memory-Shield-M
 More info about the card and how to use the libraries:
 https://www.arduino.cc/en/Tutorial/Datalogger
 https://www.arduino.cc/en/Reference/SDCardNotes
+
+# data exported to python
+![](https://github.com/ruimmpires/arduino-nose/blob/master/Figure_2.png)
