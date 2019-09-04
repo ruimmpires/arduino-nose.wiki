@@ -13,7 +13,7 @@ With this I could get some data, e.g. via Arduino Serial Plotter when the nose d
 Whenever the arduino is restarted, the new R0 is calculated, as if these are the new "clean" air conditions.
 ![](https://github.com/ruimmpires/arduino-nose/blob/master/serial_plotter_arduino_restart.jpg)
 ## Data samples
-to be added
+https://github.com/ruimmpires/arduino-nose/blob/master/DATALOG_3Sept2019.CSV
 ## next steps:
 * v2 collect data in csv file on local sdcard
 * v3 display some messages such as "nasty smell"
