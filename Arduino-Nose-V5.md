@@ -13,7 +13,7 @@ MQ8 - industrial pollutants
 Learn, analyse gas sensors.
 
 # architecture
-
+![](https://github.com/ruimmpires/arduino-nose/blob/master/architecture.png)
 
 
 
