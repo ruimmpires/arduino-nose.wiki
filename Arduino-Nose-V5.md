@@ -17,6 +17,10 @@ Learn, analyse gas sensors.
 
 # architecture
 ![](https://github.com/ruimmpires/arduino-nose/blob/master/architecture.png)
+## The Nose
+### MQTT
+http://mqtt.org/
 
+## Python part
 
 
