@@ -18,4 +18,17 @@ The above sensors connected to a ESP32, in a box with a fan.
 ![](https://github.com/ruimmpires/arduino-nose/blob/master/nose_hw_2.jpg)
 
 
+# Code
+Check release v5 in the code section.
+
+# Data collection
+
+## simple MQTT to file
+Via mosquitto in another laptop:
+mosquitto_sub -v -h 192.168.1.201 -t 'home/nose' >> log
+Using a simple script named mqtt_log_v5.sh
+Not a very good solution as I need time and headers!
+
+
+
 
