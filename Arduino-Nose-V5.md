@@ -12,18 +12,10 @@ MQ5 - natural gas
 MQ6 - LNG
 MQ8 - industrial pollutants
 
-# objectives 
-Learn, analyse gas sensors.
+# Hardware
+The above sensors connected to a ESP32, in a box with a fan.
+![](https://github.com/ruimmpires/arduino-nose/blob/master/nose_hw_1.jpg)
+![](https://github.com/ruimmpires/arduino-nose/blob/master/nose_hw_2.jpg)
 
-# architecture
-![](https://github.com/ruimmpires/arduino-nose/blob/master/architecture.png)
-## The Nose
-...code functions ...
-### MQTT
-http://mqtt.org/
-
-## Python part
-### Visualization
-https://github.com/d3/d3/wiki/Gallery
 
 
