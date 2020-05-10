@@ -15,7 +15,7 @@ Running as a container from here: https://hub.docker.com/_/influxdb
 full instructions here https://thenewstack.io/how-to-setup-influxdb-telegraf-and-grafana-on-docker-part-1/  
 http://0.0.0.0:8086/  
 config:  /etc/influxdb/influxdb.conf  
-**issues: **  
+**issues:**  
 1. influxdb web gui does not start but seems to answer correcly to a curl  
 2. log error:  
 `docker container logs -f --since 10m influxdb`  
