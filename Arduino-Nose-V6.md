@@ -15,6 +15,13 @@ Running as a container from here: https://hub.docker.com/_/influxdb
 full instructions here https://thenewstack.io/how-to-setup-influxdb-telegraf-and-grafana-on-docker-part-1/  
 http://0.0.0.0:8086/  
 config:  /etc/influxdb/influxdb.conf  
+issues: 
+1. influxdb web gui does not start but seems to answer correcly to a curl  
+2. log error:  
+   docker container logs -f --since 10m influxdb
+ts=2020-05-10T23:16:30.001070Z lvl=info msg="failed to store statistics" log_id=0MhCI55G000 service=monitor error="database not found: _internal"
+ts=2020-05-10T23:16:40.000709Z lvl=info msg="Failed to create storage" log_id=0MhCI55G000 service=monitor db_instance=_internal error="open /var/lib/influxdb/meta/meta.dbtmp: permission denied"
+
 
 ## Grafana
 Running as a container from here: https://hub.docker.com/_/grafana
