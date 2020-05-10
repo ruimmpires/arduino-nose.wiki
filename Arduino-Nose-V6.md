@@ -7,8 +7,12 @@ Learn, analyse gas sensors.
 ...code functions ...
 
 ## InfluxDB
-Running as a container from here:https://hub.docker.com/_/influxdb  
+Running as a container from here: https://hub.docker.com/_/influxdb  
+http://0.0.0.0:3000/  
 
+## Grafana
+Running as a container from here: https://hub.docker.com/_/influxdb  
+http://0.0.0.0:8086/  admin/*******
 
 ### MQTT
 http://mqtt.org/
