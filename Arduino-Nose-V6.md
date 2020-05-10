@@ -8,10 +8,10 @@ Learn, analyse gas sensors.
 
 ## InfluxDB
 Running as a container from here: https://hub.docker.com/_/influxdb  
-docker pull influxdb
-docker run -d -p 8086:8086 \
-    -v $PWD:/var/lib/influxdb \
-    influxdb
+`docker pull influxdb`  
+`docker run -d -p 8086:8086 \`  
+    `-v $PWD:/var/lib/influxdb \`  
+    `influxdb`  
 full instructions here https://thenewstack.io/how-to-setup-influxdb-telegraf-and-grafana-on-docker-part-1/  
 http://0.0.0.0:8086/  
 config:  /etc/influxdb/influxdb.conf  
