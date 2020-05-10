@@ -5,6 +5,11 @@ Learn, analyse gas sensors.
 ![](https://github.com/ruimmpires/arduino-nose/blob/master/architecture.png)
 ## The Nose
 ...code functions ...
+
+## InfluxDB
+Running as a container from here:https://hub.docker.com/_/influxdb  
+
+
 ### MQTT
 http://mqtt.org/
 
