@@ -13,6 +13,7 @@ docker run -d -p 8086:8086 \
     -v $PWD:/var/lib/influxdb \
     influxdb
 http://0.0.0.0:3000/  
+config:  /etc/influxdb/influxdb.conf  
 
 ## Grafana
 Running as a container from here: https://hub.docker.com/_/grafana
