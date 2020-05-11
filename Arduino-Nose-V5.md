@@ -28,6 +28,7 @@ Via mosquitto in another laptop:
 mosquitto_sub -v -h 192.168.1.201 -t 'home/nose' >> log  
 Using a simple script named mqtt_log_v5.sh  
 Example output:  
+`home/nose time,MQ2,MQ3,MQ4,MQ5,MQ6,MQ8`  
 `home/nose 00:20:59,189,0,236,205,247,0`  
 `home/nose 00:20:59,189,0,229,208,247,0`  
 `home/nose 00:21:00,197,0,236,207,247,0`  
@@ -44,7 +45,31 @@ Example output:
 `home/nose 00:21:02,219,0,262,234,271,0`  
 
 
-## Visualization
+## Visualization and data analysis
+### Raw data
+There is too much noise
+![](https://github.com/ruimmpires/arduino-nose/blob/master/python_log_visualization_raw.png)
+
+### Smoothing with moving average
+Looks better now.
+![](https://github.com/ruimmpires/arduino-nose/blob/master/python_log_visualization_smoothing.png)
+
+### Normalization
+Some sensors react a lot while others don't, so let's normalize to 0-1 range.
+Looks much better now.
+![](https://github.com/ruimmpires/arduino-nose/blob/master/python_log_visualization_normalized.png)
+
+### Correlation
+![](https://github.com/ruimmpires/arduino-nose/blob/master/python_log_visualization_seaborn1.png)
+![](https://github.com/ruimmpires/arduino-nose/blob/master/python_log_visualization_seaborn_correlation.png)
+	MQ2	MQ3	MQ4	MQ5	MQ6	MQ8
+MQ2	1.000000	0.139328	0.954727	0.963763	0.713534	0.236020
+MQ3	0.139328	1.000000	0.174298	0.178184	0.530747	0.031651
+MQ4	0.954727	0.174298	1.000000	0.885716	0.778636	0.254080
+MQ5	0.963763	0.178184	0.885716	1.000000	0.735975	0.270280
+MQ6	0.713534	0.530747	0.778636	0.735975	1.000000	0.530268
+MQ8	0.236020	0.031651	0.254080	0.270280	0.530268	1.000000
+Seems some sensors may be a bit unuseful, but I only tried 3 gases. I expect they will behave differently.
 
 
 
