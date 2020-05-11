@@ -17,6 +17,10 @@ http://0.0.0.0:8086/
 config:  /etc/influxdb/influxdb.conf  
 **issues:**  
 1. influxdb web gui does not start but seems to answer correcly to a curl  
+`curl -G http://localhost:8086/query --data-urlencode "q=SHOW DATABASES"`  
+`{"results":[{"statement_id":0,"series":[{"name":"databases","columns":["name"],"values":[["_internal"]]}]}]}`  
+Interesting [info in this link](https://docs.influxdata.com/influxdb/v1.5/tools/web_admin/):  
+_As of version 1.3, the web admin interface is no longer available in InfluxDB. The interface does not run on port 8083 and InfluxDB ignores the [admin] section in the configuration file if that section is present. Chronograf replaces the web admin interface with improved tooling for querying data, writing data, and database management._  
 2. log error:  
 `docker container logs -f --since 10m influxdb`  
 `ts=2020-05-10T23:16:30.001070Z lvl=info msg="failed to store statistics" log_id=0MhCI55G000 service=monitor error="database not found: _internal"`  
