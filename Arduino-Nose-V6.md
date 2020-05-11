@@ -26,21 +26,21 @@ _As of version 1.3, the web admin interface is no longer available in InfluxDB. 
 `ts=2020-05-10T23:16:40.000709Z lvl=info msg="Failed to create storage" log_id=0MhCI55G000 service=monitor db_instance=_internal error="open /var/lib/influxdb/meta/meta.dbtmp: permission denied"`  
 
 **Check:**  
-`docker exec -it influxdb /bin/bash  `
-`influx`
-`Connected to http://localhost:8086 version 1.8.0`
-`InfluxDB shell version: 1.8.0`
-`> SHOW USERS`
-`user  admin`
-`----  -----`
-`admin true`
-`There was an error writing history file: open /.influx_history: permission denied`
-`> SHOW DATABASES`
-`name: databases`
-`name`
-`----`
-`weather`
-`There was an error writing history file: open /.influx_history: permission denied`
+`docker exec -it influxdb /bin/bash`  
+`influx`  
+`Connected to http://localhost:8086 version 1.8.0`  
+`InfluxDB shell version: 1.8.0`  
+`> SHOW USERS`  
+`user  admin`  
+`----  -----`  
+`admin true`  
+`There was an error writing history file: open /.influx_history: permission denied`  
+`> SHOW DATABASES`  
+`name: databases`  
+`name`  
+`----`  
+`weather`  
+`There was an error writing history file: open /.influx_history: permission denied`  
 
 
 ## Grafana
