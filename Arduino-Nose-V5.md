@@ -71,6 +71,17 @@ MQ6	0.713534	0.530747	0.778636	0.735975	1.000000	0.530268
 MQ8	0.236020	0.031651	0.254080	0.270280	0.530268	1.000000  
 Seems some sensors may be a bit unuseful, but I only tried 3 gases. I expect they will behave differently.
 
-
+All done in a python script name log_visualization.py
+import pandas as pd
+`df = pd.read_csv("log/anose-2020-05-12.csv")`
+`#clean-up the "home/nose "`
+`#df1 = df.replace({'home/nose':None})`
+`#didn't work, so I am removing the column 1`
+`df1 = df.drop("home/nose time", axis=1)`
+`#Moving average window of 20`
+`df2 = df1.rolling(window=20).mean()`
+`#normalization 0-1`
+`df4=(df2-df2.min())/(df2.max()-df2.min())`
+`df4.to_csv(r'/home/rpires/git/arduino_nose/log/anose-2020-05-12_normalized.csv', index = False)`
 
 
