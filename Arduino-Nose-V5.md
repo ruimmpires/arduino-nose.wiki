@@ -111,7 +111,7 @@ This would be great. Seems this is possible and well documented in [github](http
 `## Edit /etc/mqtt-zabbix/keys.csv to suit. Be sure to avoid spaces, and keep it as one key per topic`  
 `/etc/init.d/mqtt-zabbix start`  HERE i replaced with systemctl status mqtt-zabbix.service  
 
-Anyway I get the message that the service fails:
+Anyway I get the message that the service fails:  
 `mqtt-zabbix.service - LSB: mqtt-zabbix daemon start/stop script`  
    `Loaded: loaded (/etc/rc.d/init.d/mqtt-zabbix; generated)`  
    `Active: failed (Result: exit-code) since Tue 2020-05-12 23:16:17 WEST; 15min ago`  
@@ -119,3 +119,8 @@ Anyway I get the message that the service fails:
   `Process: 18763 ExecStart=/etc/rc.d/init.d/mqtt-zabbix start (code=exited, status=1/FAILURE)`  
       `CPU: 4ms`  
 
+##MQTT messages into SQL
+Trying this guide using python: [Logging MQTT Sensor Data to SQL DataBase With Python](http://www.steves-internet-guide.com/logging-mqtt-sensor-data-to-sql-database-with-python/)
+Other ideas:
+* https://www.instructables.com/id/Store-Messages-From-Mosquitto-MQTT-Broker-Into-SQL/
+* https://iotbytes.wordpress.com/store-mqtt-data-from-sensors-into-sql-database/
