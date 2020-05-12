@@ -88,3 +88,34 @@ To be improved:
 * the script goes through all logs in the log folder, as a parameter
 
 
+## MQTT monitoring in Zabbix
+### How to install easily Zabbix in Fedora
+Follow this [guide](https://www.hiroom2.com/2018/07/04/fedora-28-zabbix-en/)
+
+### MQTT broker monitoring
+It is possible to monitor the MQTT broker with Zabbix. This is still not working but I installed the [template](https://share.zabbix.com/cat-app/mqtt-emq) successfully. The installation is well documented in [github](https://github.com/viniciusbo/zabbix-emqtt). However I don't get any data.
+
+### MQTT message logging in Zabbix
+This would be great. Seems this is possible and well documented in [github](https://github.com/kylegordon/mqtt-zabbix). However I can't make the service to start. The documentation does no work in fedora, so I tweaked a bit.
+`git clone https://github.com/pistolero/zbxsend /tmp/zbxsend`  
+`cd /tmp/zbxsend`  
+`sudo python setup.py install`  
+`mkdir /etc/mqtt-zabbix/`  
+`git clone git://github.com/lfsousa/mqtt-zabbix.git /usr/local/mqtt-zabbix/`  
+`cp /usr/local/mqtt-zabbix/mqtt-zabbix.cfg.example /etc/mqtt-zabbix/mqtt-zabbix.cfg`  
+`cp /usr/local/mqtt-zabbix/mqtt-zabbix.init /etc/init.d/mqtt-zabbix`  
+`update-rc.d mqtt-zabbix defaults`  HERE this fails and I replaced with sudo chkconfig --add mqtt-zabbix  
+`cp /usr/local/mqtt-zabbix/mqtt-zabbix.default /etc/default/mqtt-zabbix`  
+`## Edit /etc/default/mqtt-zabbix, /etc/mqtt-zabbix/mqtt-zabbix.cfg to suit`  
+`cp /usr/local/mqtt-zabbix/keys.csv.example /etc/mqtt-zabbix/keys.csv`  
+`## Edit /etc/mqtt-zabbix/keys.csv to suit. Be sure to avoid spaces, and keep it as one key per topic`  
+`/etc/init.d/mqtt-zabbix start`  HERE i replaced with systemctl status mqtt-zabbix.service  
+
+Anyway I get the message that the service fails:
+`mqtt-zabbix.service - LSB: mqtt-zabbix daemon start/stop script`  
+   `Loaded: loaded (/etc/rc.d/init.d/mqtt-zabbix; generated)`  
+   `Active: failed (Result: exit-code) since Tue 2020-05-12 23:16:17 WEST; 15min ago`  
+     `Docs: man:systemd-sysv-generator(8)`  
+  `Process: 18763 ExecStart=/etc/rc.d/init.d/mqtt-zabbix start (code=exited, status=1/FAILURE)`  
+      `CPU: 4ms`  
+
