@@ -124,3 +124,14 @@ Trying this guide using python: [Logging MQTT Sensor Data to SQL DataBase With P
 Other ideas:
 * https://www.instructables.com/id/Store-Messages-From-Mosquitto-MQTT-Broker-Into-SQL/
 * https://iotbytes.wordpress.com/store-mqtt-data-from-sensors-into-sql-database/
+Also has failed.
+
+##Using python to create a nice csv with date, values and show them in an HTML file
+###MQTT collection  
+Using the script **mqtt_log_v5.sh** that  will collect all MQTT data to a file.  
+###Python script running every 5 minutes
+This python script:
+* looks for the latest log
+* collects the latest data of the required MQTT topic
+* stores the data in a new csv file along with the date and time
+* 
